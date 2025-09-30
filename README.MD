@@ -32,3 +32,9 @@ src/
     ├── practice_mode.py         # Modo práctica
     └── challenge_mode.py        # Desafío real (3 min)
 ```
+
+# .ENV
+
+```
+ADERESO_TOKEN=xxxxxx-xxxxx-xxxxx-xxxxx-xxxxxx
+```
